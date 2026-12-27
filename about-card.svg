@@ -1,0 +1,90 @@
+<svg width="412" height="578" viewBox="0 0 412 578" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 10C0 4.47715 4.47715 0 10 0H402C407.523 0 412 4.47715 412 10V568C412 573.523 407.523 578 402 578H10C4.47715 578 0 573.523 0 568V10Z" fill="#292929" fill-opacity="0.5"/>
+<g opacity="0.3">
+<path d="M0 10C0 4.47715 4.47715 0 10 0H402C407.523 0 412 4.47715 412 10V568C412 573.523 407.523 578 402 578H10C4.47715 578 0 573.523 0 568V10Z" fill="#E9E9E2"/>
+</g>
+<rect x="1" y="1" width="410" height="576" rx="9" fill="#121212"/>
+
+<text fill="#DDDDD6" style="white-space: pre" xml:space="preserve" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.4px"><tspan x="13" y="25.5">ABOUT ME</tspan></text>
+
+<text fill="#F2F2ED" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4px"><tspan x="24" y="74">Hi, I’m Alina</tspan></text>
+<text fill="#A1A19A" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" letter-spacing="0px"><tspan x="24" y="98">Web Designer &amp; Frontend Developer</tspan></text>
+
+<text fill="#9A9A94" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" letter-spacing="0px">
+  <tspan x="24" y="138">I’m an emerging web designer focused on</tspan>
+  <tspan x="24" y="160">crafting clean, intuitive interfaces and</tspan>
+  <tspan x="24" y="182">bringing them to life with thoughtful,</tspan>
+  <tspan x="24" y="204">detail-oriented frontend code.</tspan>
+</text>
+
+<text fill="#9A9A94" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" letter-spacing="0px">
+  <tspan x="24" y="242">Currently studying </tspan><tspan fill="#EDEDED">Digital Media</tspan><tspan> at the</tspan>
+  <tspan x="24" y="264" fill="#EDEDED">University of Applied Sciences Upper Austria</tspan>
+  <tspan x="24" y="286">(FH OÖ · Campus Hagenberg), combining visual</tspan>
+  <tspan x="24" y="308">storytelling, UI/UX, and modern web tech.</tspan>
+</text>
+
+<line x1="24" y1="342" x2="388" y2="342" stroke="#E9E9E2" stroke-opacity="0.1" stroke-width="1"/>
+
+<text fill="#8A8A84" style="white-space: pre" xml:space="preserve" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2px"><tspan x="24" y="370">FOCUS &amp; TOOLKIT</tspan></text>
+
+<g filter="url(#dot-blue)">
+  <circle cx="28" cy="396" r="3" fill="#38BDF8"/>
+</g>
+<text style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+  <tspan x="42" y="400.5" fill="#EDEDED">Web &amp; UI Design</tspan><tspan fill="#6E6E6A">  ·  </tspan><tspan fill="#8E8E8E">Figma, Prototyping</tspan>
+</text>
+
+<g filter="url(#dot-green)">
+  <circle cx="28" cy="426" r="3" fill="#4ADE80"/>
+</g>
+<text style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+  <tspan x="42" y="430.5" fill="#EDEDED">Frontend</tspan><tspan fill="#6E6E6A">  ·  </tspan><tspan fill="#8E8E8E">JavaScript, HTML5, CSS3</tspan>
+</text>
+
+<g filter="url(#dot-red)">
+  <circle cx="28" cy="456" r="3" fill="#F87171"/>
+</g>
+<text style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+  <tspan x="42" y="460.5" fill="#EDEDED">Education</tspan><tspan fill="#6E6E6A">  ·  </tspan><tspan fill="#8E8E8E">FH OÖ · Hagenberg</tspan>
+</text>
+
+<g filter="url(#dot-purple)">
+  <circle cx="28" cy="486" r="3" fill="#C084FC"/>
+</g>
+<text style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+  <tspan x="42" y="490.5" fill="#EDEDED">Open to</tspan><tspan fill="#6E6E6A">  ·  </tspan><tspan fill="#8E8E8E">Internships &amp; Junior Roles</tspan>
+</text>
+
+<line x1="24" y1="520" x2="388" y2="520" stroke="#E9E9E2" stroke-opacity="0.08" stroke-width="1"/>
+
+<text fill="#6E6E6A" style="white-space: pre" xml:space="preserve" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6px"><tspan x="24" y="546">UPPER AUSTRIA · AT</tspan></text>
+<text fill="#6E6E6A" text-anchor="end" style="white-space: pre" xml:space="preserve" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6px"><tspan x="388" y="546">DESIGN × CODE</tspan></text>
+
+<defs>
+<filter id="dot-blue" filterUnits="userSpaceOnUse" x="15" y="383" width="26" height="26" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="b"/>
+  <feFlood flood-color="#38BDF8" flood-opacity="0.55" result="c"/>
+  <feComposite in="c" in2="b" operator="in" result="g"/>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="dot-green" filterUnits="userSpaceOnUse" x="15" y="413" width="26" height="26" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="b"/>
+  <feFlood flood-color="#4ADE80" flood-opacity="0.55" result="c"/>
+  <feComposite in="c" in2="b" operator="in" result="g"/>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="dot-red" filterUnits="userSpaceOnUse" x="15" y="443" width="26" height="26" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="b"/>
+  <feFlood flood-color="#F87171" flood-opacity="0.55" result="c"/>
+  <feComposite in="c" in2="b" operator="in" result="g"/>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="dot-purple" filterUnits="userSpaceOnUse" x="15" y="473" width="26" height="26" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="b"/>
+  <feFlood flood-color="#C084FC" flood-opacity="0.55" result="c"/>
+  <feComposite in="c" in2="b" operator="in" result="g"/>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+</svg>

@@ -1,10 +1,10 @@
-<svg width="478" height="116" viewBox="0 77 478 116" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M0 9.99999C0 4.47714 4.47715 0 10 0H468C473.523 0 478 4.47715 478 10V568C478 573.523 473.523 578 468 578H10C4.47716 578 0 573.523 0 568V9.99999Z" fill="#292929" fill-opacity="0.5"/>
+<svg width="412" height="116" viewBox="0 77 412 116" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 9.99999C0 4.47714 4.47715 0 10 0H402C407.523 0 412 4.47715 412 10V568C412 573.523 407.523 578 402 578H10C4.47716 578 0 573.523 0 568V9.99999Z" fill="#292929" fill-opacity="0.5"/>
 <g opacity="0.3">
-<path d="M0 9.99999C0 4.47714 4.47715 0 10 0H468C473.523 0 478 4.47715 478 10V568C478 573.523 473.523 578 468 578H10C4.47716 578 0 573.523 0 568V9.99999Z" fill="#E9E9E2"/>
+<path d="M0 9.99999C0 4.47714 4.47715 0 10 0H402C407.523 0 412 4.47715 412 10V568C412 573.523 407.523 578 402 578H10C4.47716 578 0 573.523 0 568V9.99999Z" fill="#E9E9E2"/>
 </g>
-<rect x="1" y="1" width="476" height="576" rx="9" fill="#121212"/>
-<path d="M1 10C1 5.02944 5.02944 1 10 1H468C472.971 1 477 5.02944 477 10V568C477 572.971 472.971 577 468 577H9.99999C5.02943 577 1 572.971 1 568V10Z" fill="#121212"/>
+<rect x="1" y="1" width="410" height="576" rx="9" fill="#121212"/>
+<path d="M1 10C1 5.02944 5.02944 1 10 1H402C406.971 1 411 5.02944 411 10V568C411 572.971 406.971 577 402 577H9.99999C5.02943 577 1 572.971 1 568V10Z" fill="#121212"/>
 <text fill="#DDDDD6" style="white-space: pre" xml:space="preserve" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.4px"><tspan x="13" y="25.5">EXPLORING CODE</tspan></text>
 <g clip-path="url(#clip0_1_2)">
 <path d="M25 57L29 61L33 57" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#DDDDD6"/>
@@ -109,12 +109,12 @@
 </g>
 <defs>
 <clipPath id="clip0_1_2">
-<rect width="452" height="504" fill="white" transform="translate(13 45)"/>
+<rect width="386" height="504" fill="white" transform="translate(13 45)"/>
 </clipPath>
 <clipPath id="clip1_1_2">
 <rect width="304" height="20" fill="white" transform="translate(129 169)"/>
 </clipPath>
-<filter id="subtle-blue" filterUnits="userSpaceOnUse" x="0" y="0" width="478" height="578" color-interpolation-filters="sRGB">
+<filter id="subtle-blue" filterUnits="userSpaceOnUse" x="0" y="0" width="412" height="578" color-interpolation-filters="sRGB">
 <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
 <feFlood flood-color="#38BDF8" flood-opacity="0.32" result="c1"/>
 <feComposite in="c1" in2="b1" operator="in" result="g1"/>
@@ -127,7 +127,7 @@
 <feMergeNode in="SourceGraphic"/>
 </feMerge>
 </filter>
-<filter id="subtle-green" filterUnits="userSpaceOnUse" x="0" y="0" width="478" height="578" color-interpolation-filters="sRGB">
+<filter id="subtle-green" filterUnits="userSpaceOnUse" x="0" y="0" width="412" height="578" color-interpolation-filters="sRGB">
 <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
 <feFlood flood-color="#4ADE80" flood-opacity="0.32" result="c1"/>
 <feComposite in="c1" in2="b1" operator="in" result="g1"/>
@@ -140,7 +140,7 @@
 <feMergeNode in="SourceGraphic"/>
 </feMerge>
 </filter>
-<filter id="subtle-red" filterUnits="userSpaceOnUse" x="0" y="0" width="478" height="578" color-interpolation-filters="sRGB">
+<filter id="subtle-red" filterUnits="userSpaceOnUse" x="0" y="0" width="412" height="578" color-interpolation-filters="sRGB">
 <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
 <feFlood flood-color="#F87171" flood-opacity="0.34" result="c1"/>
 <feComposite in="c1" in2="b1" operator="in" result="g1"/>
@@ -153,7 +153,7 @@
 <feMergeNode in="SourceGraphic"/>
 </feMerge>
 </filter>
-<filter id="subtle-purple" filterUnits="userSpaceOnUse" x="0" y="0" width="478" height="578" color-interpolation-filters="sRGB">
+<filter id="subtle-purple" filterUnits="userSpaceOnUse" x="0" y="0" width="412" height="578" color-interpolation-filters="sRGB">
 <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
 <feFlood flood-color="#C084FC" flood-opacity="0.34" result="c1"/>
 <feComposite in="c1" in2="b1" operator="in" result="g1"/>
