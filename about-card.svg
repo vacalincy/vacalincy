@@ -4,40 +4,26 @@
 <path d="M0 10C0 4.47715 4.47715 0 10 0H402C407.523 0 412 4.47715 412 10V568C412 573.523 407.523 578 402 578H10C4.47715 578 0 573.523 0 568V10Z" fill="#E9E9E2"/>
 </g>
 <rect x="1" y="1" width="410" height="576" rx="9" fill="#121212"/>
-
 <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" style="white-space: pre" xml:space="preserve">
-
 <text fill="#DDDDD6" font-size="12" font-weight="600" letter-spacing="2.4px"><tspan x="13" y="25.5">ABOUT ME</tspan></text>
-
 <text font-size="20" font-weight="600" letter-spacing="-0.3px"><tspan x="24" y="80" fill="#6E6E6A">// </tspan><tspan fill="#F2F2ED">Hi, I'm Alina</tspan></text>
-
 <g font-size="12">
-<text fill="#4A4A47" text-anchor="end"><tspan x="40" y="128">1</tspan><tspan x="40" y="154">2</tspan><tspan x="40" y="180">3</tspan><tspan x="40" y="206">4</tspan><tspan x="40" y="232">5</tspan><tspan x="40" y="258">6</tspan><tspan x="40" y="284">7</tspan><tspan x="40" y="310">8</tspan><tspan x="40" y="336">9</tspan><tspan x="40" y="362">10</tspan><tspan x="40" y="388">11</tspan></text>
-
-<text x="54" y="128"><tspan fill="#C084FC">const</tspan><tspan fill="#EDEDED"> alina </tspan><tspan fill="#8E8E8E">= {</tspan></text>
-<text x="54" y="154"><tspan fill="#7DD3FC">  name</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Alina Bezsonova"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="54" y="180"><tspan fill="#7DD3FC">  role</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Full-Stack Web Developer"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="54" y="206"><tspan fill="#7DD3FC">  studies</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Media Technology"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="54" y="232"><tspan fill="#7DD3FC">  school</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"FH Upper Austria"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="54" y="258"><tspan fill="#7DD3FC">  stack</tspan><tspan fill="#8E8E8E">: {</tspan></text>
-<text x="54" y="284"><tspan fill="#7DD3FC">    frontend</tspan><tspan fill="#8E8E8E">: [</tspan><tspan fill="#4ADE80">"HTML"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"CSS"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"JS"</tspan><tspan fill="#8E8E8E">],</tspan></text>
-<text x="54" y="310"><tspan fill="#7DD3FC">    backend</tspan><tspan fill="#8E8E8E">: [</tspan><tspan fill="#4ADE80">"APIs"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"Databases"</tspan><tspan fill="#8E8E8E">],</tspan></text>
-<text x="54" y="336"><tspan fill="#8E8E8E">  },</tspan></text>
-<text x="54" y="362"><tspan fill="#7DD3FC">  openTo</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Internships"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="54" y="388"><tspan fill="#8E8E8E">};</tspan></text>
+<text fill="#4A4A47" text-anchor="end"><tspan x="40" y="130">1</tspan><tspan x="40" y="158">2</tspan><tspan x="40" y="186">3</tspan><tspan x="40" y="214">4</tspan><tspan x="40" y="242">5</tspan><tspan x="40" y="270">6</tspan><tspan x="40" y="298">7</tspan><tspan x="40" y="326">8</tspan><tspan x="40" y="354">9</tspan><tspan x="40" y="382">10</tspan><tspan x="40" y="410">11</tspan><tspan x="40" y="438">12</tspan><tspan x="40" y="466">13</tspan><tspan x="40" y="494">14</tspan><tspan x="40" y="522">15</tspan></text>
+<text x="54.0" y="130"><tspan fill="#C084FC">const</tspan><tspan fill="#EDEDED"> alina </tspan><tspan fill="#8E8E8E">= {</tspan></text>
+<text x="68.4" y="158"><tspan fill="#7DD3FC">name</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Alina Bezsonova"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="68.4" y="186"><tspan fill="#7DD3FC">role</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Full-Stack Web Developer"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="68.4" y="214"><tspan fill="#7DD3FC">studies</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Media Technology"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="68.4" y="242"><tspan fill="#7DD3FC">school</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"FH Upper Austria"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="68.4" y="270"><tspan fill="#7DD3FC">stack</tspan><tspan fill="#8E8E8E">: {</tspan></text>
+<text x="82.8" y="298"><tspan fill="#7DD3FC">frontend</tspan><tspan fill="#8E8E8E">: [</tspan><tspan fill="#4ADE80">"HTML"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"CSS"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"JS"</tspan><tspan fill="#8E8E8E">],</tspan></text>
+<text x="82.8" y="326"><tspan fill="#7DD3FC">backend</tspan><tspan fill="#8E8E8E">: [</tspan><tspan fill="#4ADE80">"APIs"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"Databases"</tspan><tspan fill="#8E8E8E">],</tspan></text>
+<text x="68.4" y="354"><tspan fill="#8E8E8E">},</tspan></text>
+<text x="68.4" y="382"><tspan fill="#7DD3FC">openTo</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Internships"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="68.4" y="410"><tspan fill="#7DD3FC">bio</tspan><tspan fill="#8E8E8E">: [</tspan></text>
+<text x="82.8" y="438"><tspan fill="#4ADE80">"I like building the web",</tspan></text>
+<text x="82.8" y="466"><tspan fill="#4ADE80">"from database to pixel.",</tspan></text>
+<text x="68.4" y="494"><tspan fill="#8E8E8E">],</tspan></text>
+<text x="54.0" y="522"><tspan fill="#8E8E8E">};</tspan></text>
 </g>
-
-<line x1="24" y1="424" x2="388" y2="424" stroke="#E9E9E2" stroke-opacity="0.1"/>
-
-<g font-size="12">
-<text x="24" y="456"><tspan fill="#4ADE80">$</tspan><tspan fill="#EDEDED"> alina</tspan><tspan fill="#8E8E8E">.</tspan><tspan fill="#38BDF8">learn</tspan><tspan fill="#8E8E8E">(</tspan><tspan fill="#4ADE80">"everyday"</tspan><tspan fill="#8E8E8E">);</tspan></text>
-<text x="24" y="482"><tspan fill="#C084FC">&gt;</tspan><tspan fill="#8E8E8E"> status</tspan><tspan fill="#6E6E6A"> /* </tspan><tspan fill="#F87171">open_to_work</tspan><tspan fill="#6E6E6A"> */</tspan></text>
-</g>
-
-<line x1="24" y1="520" x2="388" y2="520" stroke="#E9E9E2" stroke-opacity="0.08"/>
-
-<text fill="#6E6E6A" font-size="10.5" font-weight="600" letter-spacing="1.6px"><tspan x="24" y="546">HAGENBERG · AT</tspan></text>
-<text fill="#6E6E6A" font-size="10.5" font-weight="600" letter-spacing="1.6px" text-anchor="end"><tspan x="388" y="546">&lt;/&gt; FRONT → BACK</tspan></text>
-
 </g>
 </svg>
