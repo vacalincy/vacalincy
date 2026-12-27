@@ -15,10 +15,12 @@
 </mask>
 <path d="M29 541H30V77H29H28V541H29Z" fill="#E9E9E2" fill-opacity="0.1" mask="url(#path-11-inside-1_1_2)"/>
 
-<!-- Project 1: oasis-blog (Crisp Cyan-Blue) -->
+<!-- Project 1: oasis-blog (Subtle Tight Cyan-Blue Glow) -->
 <path d="M58 89L62 93L66 89" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#DDDDD6"/>
+<g filter="url(#subtle-blue)">
 <path d="M78 92.3333L79 90.4C79.1087 90.1841 79.2741 90.0018 79.4784 89.8726C79.6827 89.7435 79.9183 89.6723 80.16 89.6667H87.3333M87.3333 89.6667C87.537 89.6663 87.7381 89.7126 87.9211 89.8021C88.1041 89.8915 88.2642 90.0217 88.389 90.1826C88.5139 90.3435 88.6003 90.5309 88.6415 90.7304C88.6826 90.9299 88.6776 91.1361 88.6267 91.3333L87.6 95.3333C87.5257 95.621 87.3575 95.8757 87.1219 96.0569C86.8864 96.238 86.5971 96.3353 86.3 96.3333H76.6667C76.313 96.3333 75.9739 96.1929 75.7239 95.9428C75.4738 95.6928 75.3333 95.3536 75.3333 95V86.3333C75.3333 85.9797 75.4738 85.6406 75.7239 85.3905C75.9739 85.1405 76.313 85 76.6667 85H79.2667C79.4897 84.9978 79.7096 85.0516 79.9065 85.1564C80.1033 85.2612 80.2707 85.4138 80.3933 85.6L80.9333 86.4C81.0547 86.5844 81.22 86.7357 81.4143 86.8404C81.6086 86.9451 81.8259 87 82.0467 87H86C86.3536 87 86.6928 87.1405 86.9428 87.3905C87.1929 87.6406 87.3333 87.9797 87.3333 88.3333V89.6667Z" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#38BDF8"/>
 <text fill="#38BDF8" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="0px"><tspan x="96" y="96.0909">oasis-blog</tspan></text>
+</g>
 <mask id="path-18-inside-2_1_2" fill="white">
 <path d="M62 109H465V193H62V109Z"/>
 </mask>
@@ -35,10 +37,12 @@
 <text fill="#8E8E8E" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="0px"><tspan x="129" y="184.091">javascript-core</tspan></text>
 </g>
 
-<!-- Project 2: photographer-portfolio (Crisp Emerald-Green) -->
+<!-- Project 2: photographer-portfolio (Subtle Tight Emerald-Green Glow) -->
 <path d="M58 205L62 209L66 205" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#DDDDD6"/>
+<g filter="url(#subtle-green)">
 <path d="M78 208.333L79 206.4C79.1087 206.184 79.2741 206.002 79.4784 205.873C79.6827 205.743 79.9183 205.672 80.16 205.667H87.3333M87.3333 205.667C87.537 205.666 87.7381 205.713 87.9211 205.802C88.1041 205.891 88.2642 206.022 88.389 206.183C88.5139 206.343 88.6003 206.531 88.6415 206.73C88.6826 206.93 88.6776 207.136 88.6267 207.333L87.6 211.333C87.5257 211.621 87.3575 211.876 87.1219 212.057C86.8864 212.238 86.5971 212.335 86.3 212.333H76.6667C76.313 212.333 75.9739 212.193 75.7239 211.943C75.4738 211.693 75.3333 211.354 75.3333 211V202.333C75.3333 201.98 75.4738 201.641 75.7239 201.391C75.9739 201.14 76.313 201 76.6667 201H79.2667C79.4897 200.998 79.7096 201.052 79.9065 201.156C80.1033 201.261 80.2707 201.414 80.3933 201.6L80.9333 202.4C81.0547 202.584 81.22 202.736 81.4143 202.84C81.6086 202.945 81.8259 203 82.0467 203H86C86.3536 203 86.6928 203.14 86.9428 203.391C87.1929 203.641 87.3333 203.98 87.3333 204.333V205.667Z" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#4ADE80"/>
 <text fill="#4ADE80" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="0px"><tspan x="96" y="212.091">photographer-portfolio</tspan></text>
+</g>
 <mask id="path-37-inside-3_1_2" fill="white">
 <path d="M62 225H465V309H62V225Z"/>
 </mask>
@@ -53,12 +57,14 @@
 <path d="M108.333 293.667H121.667" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#E9E9E2" stroke-opacity="0.7"/>
 <text fill="#8E8E8E" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="0px"><tspan x="129" y="300.091">responsive-ui</tspan></text>
 
-<!-- Project 3: malaechi (Crisp Coral-Red) -->
+<!-- Project 3: malaechi (Subtle Tight Coral-Red Glow) -->
 <path d="M58 321L62 325L66 321" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#DDDDD6"/>
+<g filter="url(#subtle-red)">
 <path d="M84 326.333H88C88.3682 326.333 88.6667 326.632 88.6667 327V329C88.6667 329.368 88.3682 329.667 88 329.667H84C83.6318 329.667 83.3333 329.368 83.3333 329V327C83.3333 326.632 83.6318 326.333 84 326.333Z" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#F87171"/>
 <path d="M80.6667 328.333H76.6667C76.313 328.333 75.9739 328.193 75.7239 327.943C75.4738 327.693 75.3333 327.354 75.3333 327V318.333C75.3333 317.98 75.4738 317.641 75.7239 317.391C75.9739 317.14 76.313 317 76.6667 317H79.2667C79.4897 316.998 79.7096 317.052 79.9065 317.156C80.1033 317.261 80.2707 317.414 80.3933 317.6L80.9333 318.4C81.0547 318.584 81.22 318.736 81.4143 318.84C81.6086 318.945 81.8259 319 82.0467 319H87.3333C87.687 319 88.0261 319.14 88.2761 319.391C88.5262 319.641 88.6667 319.98 88.6667 320.333V322" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#F87171"/>
 <path d="M87.3333 326.333V325C87.3333 324.646 87.1929 324.307 86.9428 324.057C86.6928 323.807 86.3536 323.667 86 323.667C85.6464 323.667 85.3072 323.807 85.0572 324.057C84.8071 324.307 84.6667 324.646 84.6667 325V326.333" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#F87171"/>
 <text fill="#F87171" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="0px"><tspan x="96" y="328.091">malaechi</tspan></text>
+</g>
 <mask id="path-58-inside-4_1_2" fill="white">
 <path d="M62 341H465V425H62V341Z"/>
 </mask>
@@ -76,12 +82,14 @@
 <path d="M120.333 414.333V413C120.333 412.646 120.193 412.307 119.943 412.057C119.693 411.807 119.354 411.667 119 411.667C118.646 411.667 118.307 411.807 118.057 412.057C117.807 412.307 117.667 412.646 117.667 413V414.333" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#E9E9E2" stroke-opacity="0.7"/>
 <text fill="#8E8E8E" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="0px"><tspan x="129" y="416.091">custom-styling</tspan></text>
 
-<!-- Project 4: zencore (Crisp Violet-Purple) -->
+<!-- Project 4: zencore (Subtle Tight Violet-Purple Glow) -->
 <path d="M58 437L62 441L66 437" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#DDDDD6"/>
+<g filter="url(#subtle-purple)">
 <path d="M84 442.333H88C88.3682 442.333 88.6667 442.632 88.6667 443V445C88.6667 445.368 88.3682 445.667 88 445.667H84C83.6318 445.667 83.3333 445.368 83.3333 445V443C83.3333 442.632 83.6318 442.333 84 442.333Z" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#C084FC"/>
 <path d="M80.6667 444.333H76.6667C76.313 444.333 75.9739 444.193 75.7239 443.943C75.4738 443.693 75.3333 443.354 75.3333 443V434.333C75.3333 433.98 75.4738 433.641 75.7239 433.391C75.9739 433.14 76.313 433 76.6667 433H79.2667C79.4897 432.998 79.7096 433.052 79.9065 433.156C80.1033 433.261 80.2707 433.414 80.3933 433.6L80.9333 434.4C81.0547 434.584 81.22 434.736 81.4143 434.84C81.6086 434.945 81.8259 435 82.0467 435H87.3333C87.687 435 88.0261 435.14 88.2761 435.391C88.5262 435.641 88.6667 435.98 88.6667 436.333V438" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#C084FC"/>
 <path d="M87.3333 442.333V441C87.3333 440.646 87.1929 440.307 86.9428 440.057C86.6928 439.807 86.3536 439.667 86 439.667C85.6464 439.667 85.3072 439.807 85.0572 440.057C84.8071 440.307 84.6667 440.646 84.6667 441V442.333" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#C084FC"/>
 <text fill="#C084FC" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="0px"><tspan x="96" y="444.091">zencore</tspan></text>
+</g>
 <mask id="path-82-inside-5_1_2" fill="white">
 <path d="M62 457H465V541H62V457Z"/>
 </mask>
@@ -106,5 +114,57 @@
 <clipPath id="clip1_1_2">
 <rect width="304" height="20" fill="white" transform="translate(129 169)"/>
 </clipPath>
+<filter id="subtle-blue" filterUnits="userSpaceOnUse" x="0" y="0" width="478" height="578" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
+<feFlood flood-color="#38BDF8" flood-opacity="0.32" result="c1"/>
+<feComposite in="c1" in2="b1" operator="in" result="g1"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.4" result="b2"/>
+<feFlood flood-color="#0EA5E9" flood-opacity="0.14" result="c2"/>
+<feComposite in="c2" in2="b2" operator="in" result="g2"/>
+<feMerge>
+<feMergeNode in="g2"/>
+<feMergeNode in="g1"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+<filter id="subtle-green" filterUnits="userSpaceOnUse" x="0" y="0" width="478" height="578" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
+<feFlood flood-color="#4ADE80" flood-opacity="0.32" result="c1"/>
+<feComposite in="c1" in2="b1" operator="in" result="g1"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.4" result="b2"/>
+<feFlood flood-color="#10B981" flood-opacity="0.14" result="c2"/>
+<feComposite in="c2" in2="b2" operator="in" result="g2"/>
+<feMerge>
+<feMergeNode in="g2"/>
+<feMergeNode in="g1"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+<filter id="subtle-red" filterUnits="userSpaceOnUse" x="0" y="0" width="478" height="578" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
+<feFlood flood-color="#F87171" flood-opacity="0.34" result="c1"/>
+<feComposite in="c1" in2="b1" operator="in" result="g1"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.4" result="b2"/>
+<feFlood flood-color="#EF4444" flood-opacity="0.15" result="c2"/>
+<feComposite in="c2" in2="b2" operator="in" result="g2"/>
+<feMerge>
+<feMergeNode in="g2"/>
+<feMergeNode in="g1"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+<filter id="subtle-purple" filterUnits="userSpaceOnUse" x="0" y="0" width="478" height="578" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
+<feFlood flood-color="#C084FC" flood-opacity="0.34" result="c1"/>
+<feComposite in="c1" in2="b1" operator="in" result="g1"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.4" result="b2"/>
+<feFlood flood-color="#A855F7" flood-opacity="0.15" result="c2"/>
+<feComposite in="c2" in2="b2" operator="in" result="g2"/>
+<feMerge>
+<feMergeNode in="g2"/>
+<feMergeNode in="g1"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
 </defs>
 </svg>
