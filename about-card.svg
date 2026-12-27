@@ -6,24 +6,33 @@
 <rect x="1" y="1" width="410" height="576" rx="9" fill="#121212"/>
 <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" style="white-space: pre" xml:space="preserve">
 <text fill="#DDDDD6" font-size="12" font-weight="600" letter-spacing="2.4px"><tspan x="13" y="25.5">ABOUT ME</tspan></text>
-<text font-size="20" font-weight="600" letter-spacing="-0.3px"><tspan x="24" y="80" fill="#6E6E6A">// </tspan><tspan fill="#F2F2ED">Hi, I'm Alina</tspan></text>
-<g font-size="12">
-<text fill="#4A4A47" text-anchor="end"><tspan x="40" y="130">1</tspan><tspan x="40" y="158">2</tspan><tspan x="40" y="186">3</tspan><tspan x="40" y="214">4</tspan><tspan x="40" y="242">5</tspan><tspan x="40" y="270">6</tspan><tspan x="40" y="298">7</tspan><tspan x="40" y="326">8</tspan><tspan x="40" y="354">9</tspan><tspan x="40" y="382">10</tspan><tspan x="40" y="410">11</tspan><tspan x="40" y="438">12</tspan><tspan x="40" y="466">13</tspan><tspan x="40" y="494">14</tspan><tspan x="40" y="522">15</tspan></text>
-<text x="54.0" y="130"><tspan fill="#C084FC">const</tspan><tspan fill="#EDEDED"> alina </tspan><tspan fill="#8E8E8E">= {</tspan></text>
-<text x="68.4" y="158"><tspan fill="#7DD3FC">name</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Alina Bezsonova"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="68.4" y="186"><tspan fill="#7DD3FC">role</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Full-Stack Web Developer"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="68.4" y="214"><tspan fill="#7DD3FC">studies</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Media Technology"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="68.4" y="242"><tspan fill="#7DD3FC">school</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"FH Upper Austria"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="68.4" y="270"><tspan fill="#7DD3FC">stack</tspan><tspan fill="#8E8E8E">: {</tspan></text>
-<text x="82.8" y="298"><tspan fill="#7DD3FC">frontend</tspan><tspan fill="#8E8E8E">: [</tspan><tspan fill="#4ADE80">"HTML"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"CSS"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"JS"</tspan><tspan fill="#8E8E8E">],</tspan></text>
-<text x="82.8" y="326"><tspan fill="#7DD3FC">backend</tspan><tspan fill="#8E8E8E">: [</tspan><tspan fill="#4ADE80">"APIs"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"Databases"</tspan><tspan fill="#8E8E8E">],</tspan></text>
-<text x="68.4" y="354"><tspan fill="#8E8E8E">},</tspan></text>
-<text x="68.4" y="382"><tspan fill="#7DD3FC">openTo</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Internships"</tspan><tspan fill="#8E8E8E">,</tspan></text>
-<text x="68.4" y="410"><tspan fill="#7DD3FC">bio</tspan><tspan fill="#8E8E8E">: [</tspan></text>
-<text x="82.8" y="438"><tspan fill="#4ADE80">"I like building the web",</tspan></text>
-<text x="82.8" y="466"><tspan fill="#4ADE80">"from database to pixel.",</tspan></text>
-<text x="68.4" y="494"><tspan fill="#8E8E8E">],</tspan></text>
-<text x="54.0" y="522"><tspan fill="#8E8E8E">};</tspan></text>
+<text font-size="18" font-weight="600" letter-spacing="-0.3px"><tspan x="24" y="70" fill="#6E6E6A">// </tspan><tspan fill="#F2F2ED">Hi, I'm Alina</tspan></text>
+<g font-size="10.8">
+<text fill="#4A4A47" text-anchor="end"><tspan x="36" y="104.0">1</tspan><tspan x="36" y="121.5">2</tspan><tspan x="36" y="139.0">3</tspan><tspan x="36" y="156.5">4</tspan><tspan x="36" y="174.0">5</tspan><tspan x="36" y="191.5">6</tspan><tspan x="36" y="209.0">7</tspan><tspan x="36" y="226.5">8</tspan><tspan x="36" y="244.0">9</tspan><tspan x="36" y="261.5">10</tspan><tspan x="36" y="279.0">11</tspan><tspan x="36" y="296.5">12</tspan><tspan x="36" y="314.0">13</tspan><tspan x="36" y="331.5">14</tspan><tspan x="36" y="349.0">15</tspan><tspan x="36" y="366.5">16</tspan><tspan x="36" y="384.0">17</tspan><tspan x="36" y="401.5">18</tspan><tspan x="36" y="419.0">19</tspan><tspan x="36" y="436.5">20</tspan><tspan x="36" y="454.0">21</tspan><tspan x="36" y="471.5">22</tspan><tspan x="36" y="489.0">23</tspan><tspan x="36" y="506.5">24</tspan><tspan x="36" y="524.0">25</tspan></text>
+<text x="48.0" y="104.0"><tspan fill="#C084FC">const</tspan><tspan fill="#EDEDED"> alina </tspan><tspan fill="#8E8E8E">= {</tspan></text>
+<text x="61.0" y="121.5"><tspan fill="#7DD3FC">name</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Alina Bezsonova"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="61.0" y="139.0"><tspan fill="#7DD3FC">role</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Full-Stack Web Developer"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="61.0" y="156.5"><tspan fill="#7DD3FC">education</tspan><tspan fill="#8E8E8E">: {</tspan></text>
+<text x="74.0" y="174.0"><tspan fill="#7DD3FC">field</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"Media Technology"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="74.0" y="191.5"><tspan fill="#7DD3FC">school</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">"FH Upper Austria"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="61.0" y="209.0"><tspan fill="#8E8E8E">},</tspan></text>
+<text x="61.0" y="226.5"><tspan fill="#7DD3FC">stack</tspan><tspan fill="#8E8E8E">: [</tspan></text>
+<text x="74.0" y="244.0"><tspan fill="#4ADE80">"Frontend"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"Backend"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"Databases"</tspan><tspan fill="#8E8E8E">,</tspan></text>
+<text x="74.0" y="261.5"><tspan fill="#4ADE80">"APIs"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"UI/UX"</tspan><tspan fill="#8E8E8E">, </tspan><tspan fill="#4ADE80">"Development Tools"</tspan></text>
+<text x="61.0" y="279.0"><tspan fill="#8E8E8E">],</tspan></text>
+<text x="61.0" y="296.5"><tspan fill="#7DD3FC">about</tspan><tspan fill="#8E8E8E">: </tspan><tspan fill="#4ADE80">`</tspan></text>
+<text x="74.0" y="314.0"><tspan fill="#4ADE80">I am a student of Media Technology, with a</tspan></text>
+<text x="74.0" y="331.5"><tspan fill="#4ADE80">particular interest in web development and the</tspan></text>
+<text x="74.0" y="349.0"><tspan fill="#4ADE80">creation of digital experiences.</tspan></text>
+<text x="74.0" y="384.0"><tspan fill="#4ADE80">The exploration of both frontend and backend</tspan></text>
+<text x="74.0" y="401.5"><tspan fill="#4ADE80">components in software development is a</tspan></text>
+<text x="74.0" y="419.0"><tspan fill="#4ADE80">pursuit that I find personally fulfilling.</tspan></text>
+<text x="74.0" y="436.5"><tspan fill="#4ADE80">This pursuit entails a synthesis of creativity</tspan></text>
+<text x="74.0" y="454.0"><tspan fill="#4ADE80">and technical problem-solving skills, which I</tspan></text>
+<text x="74.0" y="471.5"><tspan fill="#4ADE80">find to be both intellectually stimulating and</tspan></text>
+<text x="74.0" y="489.0"><tspan fill="#4ADE80">personally rewarding.</tspan></text>
+<text x="61.0" y="506.5"><tspan fill="#4ADE80">`,</tspan></text>
+<text x="48.0" y="524.0"><tspan fill="#8E8E8E">};</tspan></text>
 </g>
 </g>
 </svg>
