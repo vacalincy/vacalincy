@@ -1,0 +1,10 @@
+<svg width="236" height="34" viewBox="0 0 236 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="235" height="33" rx="6.5" fill="#121212" stroke="#E9E9E2" stroke-opacity="0.14"/>
+  <g transform="translate(12, 9)">
+    <path d="M9.99999 11.3333H14C14.3682 11.3333 14.6667 11.6318 14.6667 12V14C14.6667 14.3682 14.3682 14.6667 14 14.6667H9.99999C9.63181 14.6667 9.33333 14.3682 9.33333 14V12C9.33333 11.6318 9.63181 11.3333 9.99999 11.3333Z" stroke="#E9E9E2" stroke-opacity="0.55" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M6.66666 13.3333H2.66666C2.31304 13.3333 1.9739 13.1929 1.72385 12.9428C1.4738 12.6928 1.33333 12.3536 1.33333 12V3.33333C1.33333 2.97971 1.4738 2.64057 1.72385 2.39052C1.9739 2.14047 2.31304 2 2.66666 2H5.26666C5.48965 1.99781 5.70963 2.05159 5.90646 2.15641C6.10329 2.26123 6.27069 2.41375 6.39333 2.6L6.93333 3.4C7.05473 3.58435 7.22001 3.73568 7.41433 3.8404C7.60865 3.94512 7.82592 3.99996 8.04666 4H13.3333C13.687 4 14.0261 4.14047 14.2761 4.39052C14.5262 4.64057 14.6667 4.97971 14.6667 5.33333V7" stroke="#E9E9E2" stroke-opacity="0.55" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M13.3333 11.3333V10C13.3333 9.64638 13.1929 9.30724 12.9428 9.05719C12.6928 8.80714 12.3536 8.66666 12 8.66666C11.6464 8.66666 11.3072 8.80714 11.0572 9.05719C10.8071 9.30724 10.6667 9.64638 10.6667 10V11.3333" stroke="#E9E9E2" stroke-opacity="0.55" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="34" y="21.5" fill="#8E8E8E" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">zencore</text>
+  <text x="222" y="20.5" text-anchor="end" fill="#636360" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2px">PRIVATE</text>
+</svg>

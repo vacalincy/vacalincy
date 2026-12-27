@@ -1,16 +1,11 @@
-## Hi there 👋
+<p>
+  <img src="./exploring-code.svg" width="478" alt="Exploring Code — vacalincy project tree" />
+</p>
 
-<!--
-**vacalincy/vacalincy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <a href="https://github.com/vacalincy/oasis_blog"><img src="./btn-oasis-blog.svg" width="236" alt="oasis-blog" /></a>
+  <a href="https://github.com/vacalincy/Photographer_Portfolio"><img src="./btn-photographer-portfolio.svg" width="236" alt="photographer-portfolio" /></a>
+  <br />
+  <img src="./btn-malaechi.svg" width="236" alt="malaechi (private)" />
+  <img src="./btn-zencore.svg" width="236" alt="zencore (private)" />
+</p>
